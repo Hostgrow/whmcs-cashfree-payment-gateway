@@ -1,0 +1,23 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-gateways",
+  "name": "cashfree",
+  "license": "mit",
+  "category": "payments",
+  "description": {
+    "name": "Cashfree",
+    "tagline": "Accept UPI, cards, netbanking and wallets with Cashfree Payments.",
+    "short": "Accept UPI, cards, netbanking and wallets with Cashfree Payments.",
+    "long": "Cashfree checkout (API 2023-08-01). Payment is confirmed through the Cashfree Get Order API before the invoice is marked paid. INR only."
+  },
+  "support": {
+    "homepage": "https://www.cashfree.com/",
+    "docs_url": "https://www.cashfree.com/docs/"
+  },
+  "authors": [
+    {
+      "name": "Hostgrow",
+      "homepage": "https://hostgrow.in/"
+    }
+  ]
+}
